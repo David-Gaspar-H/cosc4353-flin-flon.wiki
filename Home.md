@@ -1,6 +1,3 @@
-I'll add frontend documentation to your markdown file:
-
-```markdown
 # User Management System Setup
 ## Technology Stack
 - **Frontend**: React (Vite)
