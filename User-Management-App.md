@@ -2,7 +2,7 @@
 - **Frontend**: React (Vite)
 - **Backend**: Django + Django REST Framework
 - **Database**: Azure MySQL
-- **Authentication**: Office365 (planned) + Traditional Login
+- **Authentication**: Office365 + Traditional Login
 
 ## Project Structure
 ```
