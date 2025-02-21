@@ -1,5 +1,7 @@
-# User Management System Setup
+I'll add frontend documentation to your markdown file:
 
+```markdown
+# User Management System Setup
 ## Technology Stack
 - **Frontend**: React (Vite)
 - **Backend**: Django + Django REST Framework
@@ -20,9 +22,18 @@ backend/
 ├── manage.py
 ├── requirements.txt
 └── .env
-
 frontend/
-└── (React Vite app structure)
+├── src/
+│   ├── components/
+│   │   ├── UserTable.jsx (User list and management)
+│   │   ├── UserForm.jsx (Create/Edit user form)
+│   │   └── Login.jsx (Authentication form)
+│   ├── services/
+│   │   └── api.js (API configuration and endpoints)
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+└── vite.config.js
 ```
 
 ### Key Features Implemented
@@ -43,3 +54,23 @@ frontend/
 3. **Authentication**
    - Admin permissions for user management
    - Support for Office365 authentication
+
+4. **Frontend Components**
+   - **Login Page**
+     - Traditional username/password authentication
+     - Role-based redirection
+     - Error handling for invalid credentials
+   
+   - **User Table**
+     - Material-UI DataGrid for user listing
+     - Pagination support
+     - Inline actions (Edit/Delete)
+     - Role-based access control
+     - Real-time status updates
+   
+   - **User Form**
+     - Create/Edit user functionality
+     - Form validation
+     - Role selection (admin/user)
+     - Status management (active/deactivated)
+     - Password management (required for new users, optional for updates)
