@@ -1,4 +1,3 @@
-# User Management System Setup
 ## Technology Stack
 - **Frontend**: React (Vite)
 - **Backend**: Django + Django REST Framework
